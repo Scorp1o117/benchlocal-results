@@ -4,6 +4,14 @@
   <p><a href="https://scorp1o117.github.io/benchlocal-results/">🌐 在线查看</a></p>
 </div>
 
+## English overview
+
+BenchLocal-Results is a public, MIT-licensed results database and publishing pipeline for local large language model and agent evaluation. It turns BenchLocal runs into traceable snapshots, transparent scores, generated model pages, and validated releases. The live site is the primary user-facing entry point for comparing practical performance across fixed local hardware.
+
+## 项目定位
+
+BenchLocal-Results 不是单纯的手工排行榜，而是一个面向本地模型生态的公开评测结果数据库与发布工具链。项目优先保证数据来源可追溯、评分口径透明、生成页面一致，以及结果限制和测试环境得到明确说明。
+
 ---
 
 ![首页排行榜](screenshots/leaderboard.png)
@@ -122,6 +130,24 @@ npm run check
 检查工具不会自动提交或推送网站。
 
 V1.0 的完整更新内容见 [RELEASE_NOTES_v1.0.0.md](RELEASE_NOTES_v1.0.0.md)，功能冻结与发布步骤见 [V1-RELEASE-PLAN.md](V1-RELEASE-PLAN.md)。
+
+## 🤝 Open-source project
+
+The repository is maintained as an open project. Contributions are welcome in publishing automation, data validation, documentation, accessibility, internationalization, and reproducible evaluation workflows.
+
+- Read the [contributing guide](CONTRIBUTING.md) before opening a pull request.
+- Use the [bug report](.github/ISSUE_TEMPLATE/bug_report.md) or [feature request](.github/ISSUE_TEMPLATE/feature_request.md) templates.
+- Review the [code of conduct](CODE_OF_CONDUCT.md) and [security policy](SECURITY.md).
+- Cite the project with [CITATION.cff](CITATION.cff) when using the results in public work.
+- Maintainer and coding-agent invariants are documented in [AGENTS.md](AGENTS.md).
+
+### Data integrity principles
+
+- Raw evaluation evidence is preserved and is not silently rewritten.
+- Normalized snapshots are the source of truth for generated pages.
+- Generated output is rebuilt and validated instead of manually patched.
+- Model and artifact links must be confirmed; uncertain links are left empty.
+- Results are hardware- and benchmark-specific and must not be presented as universal rankings.
 
 ## 📄 License
 
