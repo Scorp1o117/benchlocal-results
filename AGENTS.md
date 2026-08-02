@@ -3,8 +3,8 @@
 ## Project invariants
 
 - Treat raw evaluation evidence as immutable.
-- Treat \`publisher/data/models/\` as the canonical normalized data source.
-- Regenerate \`data/\`, \`models/\`, and homepage output with the publisher scripts; do not hand-edit generated result pages.
+- Treat `publisher/data/models/` as the canonical normalized data source.
+- Regenerate `data/`, `models/`, and homepage output with the publisher scripts; do not hand-edit generated result pages.
 - Preserve the distinction between max score and effective score.
 - Preserve thinking and no-thinking variants as separate source records when both exist.
 - Never invent model, artifact, publisher, or upstream URLs.
@@ -14,12 +14,12 @@
 
 For code, data, or generated-page changes, run:
 
-\`\`\`bash
+```bash
 npm test
 npm run check
-\`\`\`
+```
 
-Run \`npm run build\` before validation when source snapshots or page-generation logic changed.
+Run `npm run build` before validation when source snapshots or page-generation logic changed.
 
 ## Change discipline
 
