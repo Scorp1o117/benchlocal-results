@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use BenchLocal-Results in research, model cards, or other public work, please cite this project."
+title: "BenchLocal-Results"
+type: software
+abstract: "An open, hardware-aware results database and publishing pipeline for local large language model and agent evaluation."
+version: "1.1.0"
+date-released: 2026-07-20
+authors:
+  - name: "Scorp1o117"
+repository-code: "https://github.com/Scorp1o117/benchlocal-results"
+url: "https://scorp1o117.github.io/benchlocal-results/"
+license: MIT
+keywords:
+  - local-llm
+  - model-evaluation
+  - benchmark
+  - agent-evaluation
+  - llama.cpp
