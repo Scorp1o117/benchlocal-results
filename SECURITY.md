@@ -28,6 +28,6 @@ Incorrect benchmark data, ordinary rendering bugs, and broken external model lin
 
 ## Supported versions
 
-The \`main\` branch and the latest published release receive maintenance attention. Older revisions may not receive security fixes.
+The `main` branch and the latest published release receive maintenance attention. Older revisions may not receive security fixes.
 
 Please allow reasonable time for investigation before public disclosure.
