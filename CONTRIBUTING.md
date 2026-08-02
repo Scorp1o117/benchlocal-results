@@ -12,18 +12,18 @@ Thank you for helping improve BenchLocal-Results. Contributions are welcome in d
 
 The publisher requires Node.js 20 or newer.
 
-\`\`\`bash
+```bash
 npm test
 npm run check
-\`\`\`
+```
 
-Use \`npm run build\` when generated catalog data, model pages, or the homepage need to be refreshed. Run the full check suite before opening a pull request.
+Use `npm run build` when generated catalog data, model pages, or the homepage need to be refreshed. Run the full check suite before opening a pull request.
 
 ## Data and generated files
 
 - Raw test runs are the source evidence and must not be silently modified or deleted.
-- Normalized snapshots under \`publisher/data/models/\` are the canonical site data.
-- Files under \`data/\`, \`models/\`, and other generated locations should be regenerated with the publisher tools instead of edited by hand.
+- Normalized snapshots under `publisher/data/models/` are the canonical site data.
+- Files under `data/`, `models/`, and other generated locations should be regenerated with the publisher tools instead of edited by hand.
 - A result contribution should identify the model artifact, upstream model, benchmark suites, variant, hardware, backend, sampling parameters, run provenance, and any relevant limitation.
 - Do not guess model or artifact URLs. Leave an uncertain link empty and explain the uncertainty.
 - Replacing an existing result requires explicit evidence and the publisher's replacement flow.
