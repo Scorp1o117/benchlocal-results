@@ -13,9 +13,9 @@
 
 ## Validation
 
-- [ ] \`npm test\`
-- [ ] \`npm run check\`
-- [ ] \`npm run build\` (when generated files changed)
+- [ ] `npm test`
+- [ ] `npm run check`
+- [ ] `npm run build` (when generated files changed)
 - [ ] Manual browser or mobile check (when UI changed)
 
 ## Data and provenance
